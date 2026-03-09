@@ -1,8 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
 
-  <!-- ============================================================
-       STYLING (CSS inside <defs>)
-       ============================================================ -->
   <defs>
     <style>
       .sky          { fill: #87CEEB; }
@@ -104,8 +101,6 @@
     <circle cx="-27" cy="48"  r="36" class="foliage-mid"/>
     <circle cx="27"  cy="48"  r="36" class="foliage-mid"/>
     <circle cx="0"   cy="6"   r="36" class="foliage-mid"/>
-    <circle cx="-14" cy="18"  r="22" class="foliage-lite"/>
-    <circle cx="14"  cy="16"  r="20" class="foliage-lite"/>
   </g>
 
   <g id="flower-bush" transform="translate(610, 355)">
